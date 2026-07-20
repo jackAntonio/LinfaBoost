@@ -1,0 +1,16 @@
+# ISO et artefacts de build
+*.iso
+*.img
+build_tmp/
+/tmp/
+
+# Systeme
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editeurs
+.vscode/
+.idea/
+*.swp
+*~
